@@ -25,9 +25,9 @@
 
 I am a **Cloud, SRE & DevOps Engineer** with a solid background in critical infrastructure, high-availability environments, Linux kernel tuning, and network engineering. Holding a B.S. in Information Systems and a Postgraduate specialization in **Cybersecurity**, I bridge the gap between resilient cloud architecture, deep observability, and **AI-driven automation (AIOps & RAG Agents)** to reduce MTTR and scale operations.
 
-- 🔭 **Focus:** Architecting resilient Multi-Cloud infrastructures (AWS, OCI, GCP, Azure), Kubernetes clusters (KEDA, Istio, Argo CD), and end-to-end Observability pipelines.
-- 🧠 **AI in Production:** Building autonomous SRE RAG Agents (`FastAPI`, `Redis`, `Ollama`), hybrid vector search engines (`pgvector` / FAISS), and LLM workflows to accelerate incident root-cause analysis (RCA).
-- 🛡️ **Security & Reliability:** Implementing Pod Security Standards, Istio STRICT mTLS, Vault/ESO, Chaos Engineering, Infrastructure as Code (Terraform/Ansible), and FinOps best practices.
+- 🔭 **Focus:** Architecting resilient Multi-Cloud infrastructures (AWS, OCI, GCP, Azure), Kubernetes clusters (Helm, KEDA, Istio, Argo CD, Nginx), and end-to-end Observability pipelines (Prometheus, Alertmanager, Grafana, OpenTelemetry, Jaeger).
+- 🧠 **AI in Production:** Building autonomous SRE RAG Agents (`FastAPI`, `Redis`, `PyTorch`, `Ollama`), 3-stage hybrid vector search (`pgvector` HNSW / BM25 / FlashRank / FAISS), and LLM workflows with guardrails to accelerate incident root-cause analysis (RCA).
+- 🛡️ **Security & Reliability:** Implementing Zero-Trust Kubernetes (PSS Restricted, Istio STRICT mTLS, Vault/ESO, SealedSecrets, Trivy), Linux kernel Chaos Engineering (`cgroups`, `CFS`, `tc netem`), Infrastructure as Code (Terraform/Ansible), and FinOps best practices.
 - ⚡ **Tech Creator:** Sharing practical insights on Cloud, Containers, Linux, and SRE on [Instagram (@carlosmagno_cloudengineer)](https://www.instagram.com/carlosmagno_cloudengineer/) and [LinkedIn](https://www.linkedin.com/in/carlosmagnogcs/).
 
 ---
@@ -36,9 +36,9 @@ I am a **Cloud, SRE & DevOps Engineer** with a solid background in critical infr
 
 Sou **Cloud Engineer, SRE & DevOps** com forte vivência na operação de infraestruturas críticas, ambientes de alta disponibilidade, Linux e engenharia de redes. Bacharel em Sistemas de Informação e Pós-graduado em **Cibersegurança**, uno arquitetura Cloud resiliente, observabilidade avançada e **automação com Inteligência Artificial (AIOps & Agentes RAG)** para reduzir o MTTR e escalar operações com segurança.
 
-- 🔭 **Atuação Principal:** Arquitetura e sustentação Multi-Cloud (AWS, OCI, GCP, Azure), orquestração com Kubernetes (KEDA, Istio, Argo CD) e pipelines completos de Observabilidade.
-- 🧠 **IA Aplicada a SRE:** Desenvolvimento de Agentes RAG para resposta a incidentes (`FastAPI`, `Redis`, `Ollama`), busca vetorial híbrida (`pgvector` / FAISS) e integração de LLMs para diagnóstico rápido de causa raiz (RCA).
-- 🛡️ **Segurança & Confiabilidade:** Implementação de Chaos Engineering, Hardening de Containers, Istio STRICT mTLS, Vault/ESO, Infraestrutura como Código (Terraform/Ansible) e cultura FinOps.
+- 🔭 **Atuação Principal:** Arquitetura e sustentação Multi-Cloud (AWS, OCI, GCP, Azure), orquestração com Kubernetes (Helm, KEDA, Istio, Argo CD, Nginx) e pipelines completos de Observabilidade (Prometheus, Alertmanager, Grafana, OpenTelemetry, Jaeger).
+- 🧠 **IA Aplicada a SRE:** Desenvolvimento de Agentes RAG autônomos (`FastAPI`, `Redis`, `PyTorch`, `Ollama`), busca vetorial híbrida em 3 estágios (`pgvector` HNSW / BM25 / FlashRank / FAISS) e integração de LLMs com guardrails para diagnóstico rápido de causa raiz (RCA).
+- 🛡️ **Segurança & Confiabilidade:** Implementação de infraestrutura Zero-Trust (PSS Restricted, Istio STRICT mTLS, Vault/ESO, SealedSecrets, Trivy), Chaos Engineering no Kernel Linux (`cgroups`, `CFS`, `tc netem`), Infraestrutura como Código (Terraform/Ansible) e cultura FinOps.
 - ⚡ **Comunidade & Conteúdo:** Compartilho laboratórios reais, arquiteturas e dicas práticas de Cloud, Docker, Linux e SRE no [Instagram (@carlosmagno_cloudengineer)](https://www.instagram.com/carlosmagno_cloudengineer/) e no [LinkedIn](https://www.linkedin.com/in/carlosmagnogcs/).
 
 ---
@@ -63,11 +63,13 @@ Sou **Cloud Engineer, SRE & DevOps** com forte vivência na operação de infrae
 
 <p align="left">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
   <img src="https://img.shields.io/badge/KEDA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="KEDA" />
-  <img src="https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white" alt="Istio" />
-  <img src="https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black" alt="HashiCorp Vault" />
+  <img src="https://img.shields.io/badge/Istio_mTLS-466BB0?style=for-the-badge&logo=istio&logoColor=white" alt="Istio mTLS" />
+  <img src="https://img.shields.io/badge/Vault_%7C_ESO-FFEC6E?style=for-the-badge&logo=vault&logoColor=black" alt="Vault and ESO" />
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white" alt="Trivy" />
   <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="ArgoCD" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -76,7 +78,7 @@ Sou **Cloud Engineer, SRE & DevOps** com forte vivência na operação de infrae
 **Observability & SRE Telemetry**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Prometheus_%7C_Alertmanager-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus and Alertmanager" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
   <img src="https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Loki" />
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
@@ -93,6 +95,7 @@ Sou **Cloud Engineer, SRE & DevOps** com forte vivência na operação de infrae
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/pgvector_%7C_FAISS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector and FAISS" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
@@ -125,7 +128,7 @@ Sou **Cloud Engineer, SRE & DevOps** com forte vivência na operação de infrae
 
 ## 🚀 Featured SRE & AI Projects | Projetos em Destaque
 
-- 🔥 **[sre_rag_agent](https://github.com/magnomct/sre_rag_agent)** — *Incident Simulation Lab & AIOps Platform (v5.0)*: Autonomous SRE agent with Alertmanager OODA auto-triage + HITL, `pgvector` HNSW + BM25 hybrid search, `FastAPI` + `Redis` Pub/Sub, `Ollama`/OpenAI-compatible LLMs, Linux cgroups chaos engineering, KEDA, Istio STRICT mTLS, Vault/ESO, OpenTelemetry/Jaeger, and Argo CD GitOps.
+- 🔥 **[sre_rag_agent](https://github.com/magnomct/sre_rag_agent)** — *Enterprise SRE Platform & Closed-Loop GitOps Lab (v5.0)*: Autonomous OODA-loop agent with HITL approval, Alertmanager auto-triage, ArgoCD causal deploy correlation, 3-Stage Hybrid RAG (`pgvector` HNSW + technical BM25 + FlashRank), `FastAPI` + `Redis 7` + `PyTorch` CPU + pluggable `Ollama`/OpenAI LLMs with guardrails, Linux kernel Chaos Engineering (`cgroups`, `CFS`, `tc netem`), 3D observability (Prometheus, Grafana, OpenTelemetry, Jaeger), and Zero-Trust infra (Helm PSS Restricted, Istio STRICT mTLS, KEDA, Vault/ESO, SealedSecrets, Trivy, Nginx, Terraform OCI).
 - ☁️ **[challenge_alura_one_pro](https://github.com/magnomct/challenge_alura_one_pro)** — *SRE RAG Agent on Oracle Cloud (OCI)*: Full IaC provisioning with Terraform & Ansible, integrating Streamlit, FAISS vector search, NVIDIA NIM, and PostgreSQL.
 - ☸️ **[challenge_k8s_pro](https://github.com/magnomct/challenge_k8s_pro)** — *Production-Grade Kubernetes Architecture*: Scalable cluster deployment, container orchestration, and cloud-native resilience patterns.
 - ⚙️ **[desafio1_mentoriaDevOps](https://github.com/magnomct/desafio1_mentoriaDevOps)** — *IaC Environment Automation*: Reproducible multi-node infrastructure provisioning using Vagrant and Ansible playbooks.
